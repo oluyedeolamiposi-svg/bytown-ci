@@ -1,0 +1,3 @@
+Q1: The package has it because it must wait for both test jobs to finish before building the Docker image. If one test job fails, the package job is skipped.
+Q2: Continuous Delivery means the code is automatically tested and prepped for release, but it needs human intervention to start deployment, Continuous Deployment automatically releases changes to production after they pass required checks.
+Q3: A difference is that Jenkins is usually installed and managed on a company's own server, while GitHub Actions is built into GitHub. A company might choose Jenkins because it wants more control over its CI/CD environment.
